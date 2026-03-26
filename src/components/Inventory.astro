@@ -1,0 +1,146 @@
+<section class="basis-[60%] scooped-corners bg-black/40 relative">
+  <div class="px-8 pt-8 pb-8 w-full h-full flex flex-col gap-6 justify-start items-center">
+    
+    <!-- Weapons & Shields -->
+    <div class="grid grid-cols-4 gap-4 w-full justify-items-center">
+      <!-- R1 -->
+      <div class="w-16 h-20 border border-[#3F3124] bg-gradient-to-b from-[#1a1410] to-[#0a0806] flex justify-center items-center shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative">
+        <span class="text-[#e6e1d6] opacity-30 text-3xl drop-shadow-md">⚔️</span>
+      </div>
+      <!-- R2 -->
+      <div class="w-16 h-20 border border-[#3F3124] bg-gradient-to-b from-[#1a1410] to-[#0a0806] flex justify-center items-center shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative"></div>
+      <!-- L1 -->
+      <div class="w-16 h-20 border border-[#3F3124] bg-gradient-to-b from-[#1a1410] to-[#0a0806] flex justify-center items-center shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative">
+        <span class="text-[#e6e1d6] opacity-30 text-3xl drop-shadow-md">🛡️</span>
+      </div>
+      <!-- L2 -->
+      <div class="w-16 h-20 border border-[#3F3124] bg-gradient-to-b from-[#1a1410] to-[#0a0806] flex justify-center items-center shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative"></div>
+    </div>
+
+    <!-- Ammo -->
+    <div class="grid grid-cols-4 gap-4 w-full justify-items-center mb-1">
+      <div class="w-16 h-12 border border-[#3F3124] flex justify-center items-center rounded-sm bg-black/30">
+        <div class="w-12 h-6 border border-[#3F3124] border-dashed rounded-[50%] opacity-50"></div>
+      </div>
+      <div class="w-16 h-12 border border-[#3F3124] flex justify-center items-center rounded-sm bg-black/30">
+        <div class="w-12 h-6 border border-[#3F3124] border-dashed rounded-[50%] opacity-50"></div>
+      </div>
+      <div class="w-16 h-12 border border-[#3F3124] flex justify-center items-center rounded-sm bg-black/30">
+        <div class="w-12 h-6 border border-[#3F3124] border-dashed rounded-[50%] opacity-50"></div>
+      </div>
+      <div class="w-16 h-12 border border-[#3F3124] flex justify-center items-center rounded-sm bg-black/30">
+        <div class="w-12 h-6 border border-[#3F3124] border-dashed rounded-[50%] opacity-50"></div>
+      </div>
+    </div>
+
+    <!-- Armor -->
+    <div class="grid grid-cols-4 gap-4 w-full justify-items-center">
+      <div class="w-16 h-20 border border-[#3F3124] bg-gradient-to-b from-[#1a1410] to-[#0a0806] flex justify-center items-center shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative">
+        <span class="text-[#e6e1d6] opacity-30 text-4xl drop-shadow-md pb-2">🪖</span>
+      </div>
+      <div class="w-16 h-20 border border-[#3F3124] bg-gradient-to-b from-[#1a1410] to-[#0a0806] flex justify-center items-center shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative">
+        <span class="text-[#e6e1d6] opacity-30 text-3xl drop-shadow-md pb-2">👕</span>
+      </div>
+      <div class="w-16 h-20 border border-[#3F3124] bg-gradient-to-b from-[#1a1410] to-[#0a0806] flex justify-center items-center shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative">
+        <span class="text-[#e6e1d6] opacity-30 text-3xl drop-shadow-md pb-2">🧤</span>
+      </div>
+      <div class="w-16 h-20 border border-[#3F3124] bg-gradient-to-b from-[#1a1410] to-[#0a0806] flex justify-center items-center shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative">
+        <span class="text-[#e6e1d6] opacity-30 text-3xl drop-shadow-md pb-2">👢</span>
+      </div>
+    </div>
+
+    <!-- Rings -->
+    <div class="grid grid-cols-4 gap-4 w-full justify-items-center mt-2">
+      <div class="w-12 h-12 border border-[#3F3124] border-dashed rounded-[50%] opacity-50 bg-black/30 flex justify-center items-center">
+         <span class="text-[#e6e1d6] opacity-30 text-sm drop-shadow-md">💍</span>
+      </div>
+      <div class="w-12 h-12 border border-[#3F3124] border-dashed rounded-[50%] opacity-50 bg-black/30 flex justify-center items-center"></div>
+      <div class="w-12 h-12"></div>
+      <div class="w-12 h-12 border border-[#3f3124] bg-black/30"></div>
+    </div>
+    
+  </div>
+</section>
+
+<style>
+  .scooped-corners {
+    --scoop-radius: 40px;
+    --border-width: 5px;
+    --border-color: #3f3124;
+    --background-color: transparent;
+    --border-stop: calc(var(--scoop-radius) + var(--border-width));
+    --scoop-gradient: rgba(255, 255, 255, 0) var(--scoop-radius),
+      var(--border-color) calc(var(--scoop-radius) + 1px),
+      var(--border-color) var(--border-stop),
+      var(--background-color) calc(var(--border-stop) + 1px);
+
+    padding: 0px var(--border-stop);
+
+    background: var(--background-color);
+    background:
+      radial-gradient(circle at 0 0, var(--scoop-gradient)) top left,
+      radial-gradient(circle at 100% 0, var(--scoop-gradient)) top right,
+      radial-gradient(circle at 100% 100%, var(--scoop-gradient)) bottom right,
+      radial-gradient(circle at 0 100%, var(--scoop-gradient)) bottom left;
+    background-size: 50% 50%;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(
+        to bottom,
+        var(--border-color) 0,
+        var(--border-color) var(--border-width)
+      ),
+      linear-gradient(
+        to left,
+        var(--border-color) 0,
+        var(--border-color) var(--border-width)
+      ),
+      linear-gradient(
+        to top,
+        var(--border-color) 0,
+        var(--border-color) var(--border-width)
+      ),
+      linear-gradient(
+        to right,
+        var(--border-color) 0,
+        var(--border-color) var(--border-width)
+      ),
+      radial-gradient(circle at 0 0, var(--scoop-gradient)),
+      radial-gradient(circle at 100% 0, var(--scoop-gradient)),
+      radial-gradient(circle at 100% 100%, var(--scoop-gradient)),
+      radial-gradient(circle at 0 100%, var(--scoop-gradient)),
+      linear-gradient(
+        to right,
+        var(--background-color) 0,
+        var(--background-color) 1px
+      ),
+      linear-gradient(
+        to right,
+        var(--background-color) 0,
+        var(--background-color) 1px
+      );
+
+    background-position:
+      top center,
+      right center,
+      bottom center,
+      left center,
+      top left,
+      top right,
+      bottom right,
+      bottom left,
+      top center,
+      left center;
+
+    background-size:
+      calc(100% - (var(--scoop-radius) + 1px) * 2) var(--border-width),
+      var(--border-width) calc(100% - (var(--scoop-radius) + 1px) * 2),
+      calc(100% - (var(--scoop-radius) + 1px) * 2) var(--border-width),
+      var(--border-width) calc(100% - (var(--scoop-radius) + 1px) * 2),
+      var(--border-stop) var(--border-stop),
+      var(--border-stop) var(--border-stop),
+      var(--border-stop) var(--border-stop),
+      var(--border-stop) var(--border-stop),
+      calc(100% - var(--border-stop) * 2) 100%,
+      100% calc(100% - var(--border-stop) * 2);
+  }
+</style>

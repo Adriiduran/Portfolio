@@ -11,14 +11,16 @@ import Inventory from "../components/Inventory.astro";
   <main class="w-full h-full px-15 pt-10">
     <Header />
     <section class="w-full flex gap-10">
-      <section class="basis-[60%] flex flex-col gap-10">
+      <section class="basis-[60%] flex-shrink-0 flex flex-col gap-10">
         <CharacterCustomization />
         <div class="flex flex-row gap-10">
           <Attributes />
           <Inventory />
         </div>
       </section>
-      <CharacterModel />
+      <section class="flex-grow">
+        <CharacterModel />
+      </section>
     </section>
   </main>
 </Layout>

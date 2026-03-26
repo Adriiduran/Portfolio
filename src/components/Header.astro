@@ -1,24 +1,31 @@
-<header class="w-full flex flex-row items-center px-5">
-    <img 
-        class="w-40 h-40"
-        src="/public/images/characterCreationFace.png" 
-        alt="Character creation"
-    />
-    <div class="flex flex-col items-start grow">
-        <h1 class="text-5xl px-2 mb-2">
+<header class="w-full flex flex-row items-center gap-6 px-5 mb-6">
+    <div class="border-[2px] border-[#3F3124] shrink-0 bg-black/50 shadow-lg p-0.5">
+      <img 
+          class="w-[124px] h-[124px] object-cover object-top"
+          src="/images/characterCreationFace.png" 
+          alt="Character creation"
+      />
+    </div>
+    <div class="flex flex-col items-start grow justify-center pt-2">
+        <h1 class="text-[2.75rem] px-2 mb-2 font-medium tracking-normal text-[#e6e1d6] drop-shadow-md">
             Create Character
         </h1>
-        <div class="w-full h-[4px] baseline mb-1"></div>
-        <div class="w-full h-[4px] baseline"></div>
-        <h2 class="text-4xl px-3 mb-2">
-            Enter name
-        </h2>
-        <div class="w-full h-[4px] baseline"></div>
+        <div class="w-full h-[2px] divider-gradient mb-1"></div>
+        <div class="w-full h-[1px] divider-gradient"></div>
+        
+        <div class="flex flex-row items-center mt-2.5 mb-1 px-3 w-full gap-4">
+          <h2 class="text-[2rem] text-[#9c9384]">
+              Enter name
+          </h2>
+          <!-- Note: This acts as the space where a name could be dynamically displayed or input -->
+          <input type="text" class="bg-transparent text-[2rem] text-[#e6e1d6] outline-none w-full font-light" placeholder="" />
+        </div>
+        <div class="w-full h-[2px] divider-gradient"></div>
     </div>
 </header>
 
 <style>
-    .baseline {
-        background-color: #3F3124;
+    .divider-gradient {
+        background: linear-gradient(to right, #3F3124 0%, #3F3124 70%, transparent 100%);
     }
 </style>

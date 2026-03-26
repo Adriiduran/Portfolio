@@ -1,13 +1,13 @@
 @font-face {
     font-family: 'Optimus';
-    src: url('/public/fonts/OptimusPrinceps.ttf') format('truetype');
+    src: url('/fonts/OptimusPrinceps.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
 }
 
 @font-face {
   font-family: 'Garamond';
-  src: url('/public/fonts/Garamond.ttf') format('truetype');
+  src: url('/fonts/Garamond.ttf') format('truetype');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
